@@ -1,0 +1,3 @@
+/* ProductCard.module.css */
+.carte { border: 1px solid #ddd; border-radius: 10px; padding: 15px; background: white; }
+.carte:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
